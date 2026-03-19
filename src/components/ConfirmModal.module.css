@@ -1,0 +1,29 @@
+﻿.backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.85); backdrop-filter: blur(10px); z-index: 100; display: flex; align-items: center; justify-content: center; padding: 20px; animation: fadeIn 0.2s ease; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.modal { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: 36px 32px; max-width: 440px; width: 100%; position: relative; animation: slideUp 0.3s ease; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+@keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+.close { position: absolute; top: 16px; right: 16px; background: var(--surface2); color: var(--text2); border-radius: 8px; padding: 6px; display: flex; align-items: center; transition: all 0.15s; }
+.close:hover { background: var(--bg3); color: var(--text); }
+.successIcon { color: #22c55e; filter: drop-shadow(0 0 20px rgba(34,197,94,0.4)); animation: pop 0.4s cubic-bezier(0.34,1.56,0.64,1); }
+@keyframes pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.title { font-family: var(--font-display); font-size: 28px; letter-spacing: 1px; }
+.subtitle { font-size: 13px; color: var(--text2); margin-top: -4px; }
+.ticket { width: 100%; background: var(--bg3); border: 1px solid var(--border); border-radius: 16px; padding: 20px; margin-top: 8px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.ticketTop { display: flex; justify-content: space-between; align-items: flex-start; }
+.movieName { font-family: var(--font-display); font-size: 20px; letter-spacing: 0.5px; }
+.ticketCode { font-size: 11px; color: var(--text3); font-family: monospace; letter-spacing: 1px; }
+.ticketDetails { display: flex; flex-direction: column; gap: 8px; }
+.detail { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text2); }
+.divider { height: 1px; background: var(--border); position: relative; margin: 2px -20px; }
+.cutLeft, .cutRight { position: absolute; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; border-radius: 50%; background: var(--surface); border: 1px solid var(--border); }
+.cutLeft { left: -9px; } .cutRight { right: -9px; }
+.seatsList { display: flex; flex-wrap: wrap; gap: 6px; }
+.seatChip { font-size: 12px; font-family: monospace; padding: 4px 8px; background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; color: var(--text2); }
+.seatChip[data-vip="true"] { background: rgba(124,58,237,0.15); border-color: rgba(124,58,237,0.3); color: #a78bfa; }
+.totalLine { display: flex; justify-content: space-between; font-size: 13px; color: var(--text2); padding-top: 8px; border-top: 1px solid var(--border); }
+.totalAmount { font-family: var(--font-display); font-size: 22px; color: var(--text); }
+.actions { display: flex; gap: 10px; width: 100%; margin-top: 8px; }
+.downloadBtn { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 12px; background: var(--surface2); color: var(--text2); border-radius: 10px; font-size: 13px; font-weight: 500; border: 1px solid var(--border); transition: all 0.15s; }
+.downloadBtn:hover { background: var(--bg3); color: var(--text); }
+.closeBtn { flex: 1; padding: 12px; background: var(--red); color: white; border-radius: 10px; font-size: 13px; font-weight: 600; transition: all 0.2s; }
+.closeBtn:hover { background: #ff3348; box-shadow: 0 6px 20px var(--red-glow); }
